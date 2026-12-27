@@ -1,4 +1,4 @@
-# PL101ProjectTemplate
+# cangkang
 
 Coursework from Nathan's University PL101 (a programming-languages course), written in 2012. Two JavaScript exercises:
 
